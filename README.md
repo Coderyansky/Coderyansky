@@ -58,4 +58,4 @@ Focused on clean architecture, performance and intentional UX.
 
 ## Contact
 
-* Email: [kodr0110@gmail.com](mailto:kodr0110@gmail.com)
+* Email: [coderyansky@remindance.com](mailto:coderyansky@remindance.com)
